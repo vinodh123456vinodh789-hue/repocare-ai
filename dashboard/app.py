@@ -1,4 +1,5 @@
 
+
 import json
 
 import requests
@@ -86,10 +87,5 @@ with helper_tab:
             draft_release_notes(version, merged.splitlines()),
             language="markdown",
         )
-
-st.sidebar.info("Rule-based first release. GitHub integration is read-only.")
-
-    if st.button("Draft release notes"):
-        st.code(draft_release_notes(version, merged.splitlines()), language="markdown")
 
 st.sidebar.info("Rule-based first release. GitHub integration is read-only.")
