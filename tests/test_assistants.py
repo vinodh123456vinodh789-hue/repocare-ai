@@ -1,5 +1,9 @@
+
 from repocare.assistants import (
-    draft_release_notes, pull_request_checklist, suggest_issue_labels, summarize_issue,
+    draft_release_notes,
+    pull_request_checklist,
+    summarize_issue,
+    suggest_issue_labels,
 )
 
 
@@ -10,7 +14,10 @@ def test_issue_label_suggestions():
 
 
 def test_security_pr_adds_review():
-    assert any("security-focused" in x for x in pull_request_checklist("Change token permissions"))
+    assert any(
+        "security-focused" in item
+        for item in pull_request_checklist("Change token permissions")
+    )
 
 
 def test_release_notes_and_summary():
