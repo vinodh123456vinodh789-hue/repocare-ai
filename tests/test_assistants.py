@@ -1,4 +1,3 @@
-
 from repocare.assistants import (
     draft_release_notes,
     pull_request_checklist,
