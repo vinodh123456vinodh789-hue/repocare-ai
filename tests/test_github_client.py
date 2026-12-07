@@ -1,4 +1,3 @@
-
 import pytest
 
 from repocare.github_client import parse_repo
