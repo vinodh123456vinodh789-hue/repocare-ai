@@ -1,1 +1,0 @@
-requests>=2.31,<3\npython-dotenv>=1.0,<2\nstreamlit>=1.32,<2\npytest>=8,<9\nruff>=0.6,<1\n
